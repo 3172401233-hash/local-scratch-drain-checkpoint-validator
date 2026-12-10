@@ -1,0 +1,14 @@
+{
+  "name": "local-scratch-drain-checkpoint-validator",
+  "version": "1.0.0",
+ "private": true,
+  "type": "module",
+  "description": "Fencing/lease protocol validator for node-local scratch checkpoint drain safety",
+  "scripts": {
+    "test": "node index.js --all",
+    "start": "node index.js --all"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
